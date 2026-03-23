@@ -1,15 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="./script.js" defer></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Alice no País das Maravilhas</title>
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <h1>Olárrrrrssss</h1>
+
+<h1> Alice no País das Maravilhas</h1>
+
+<img src="alice.jpg" alt="Alice no País das Maravilhas com o Gato Cheshire" class="imagem-banner" />
+
+<div class="controles">
+    <label for="qtd-letras">Destacar palavras com quantas letras?</label>
+    <input type="number" id="qtd-letras" min="1" placeholder="Ex: 5" />
+    <button onclick="destacarPorLetras()">Destacar</button>
+    <button onclick="limparDestaque()">Limpar</button>
+</div>
+
+<div class="controles">
+    <label for="palavra-busca">Qual palavra quer contar?</label>
+    <input type="text" id="palavra-busca" placeholder="Ex: alice" />
+    <button onclick="contarPalavra()">Contar</button>
+</div>
+<div id="resultado-contagem"></div>
+
+<div id="texto"></div>
+
+<script src="script.js"></script>
 </body>
 </html>
-
-a = 3;
-

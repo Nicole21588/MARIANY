@@ -1,0 +1,90 @@
+:root {
+  --primary-color: #d81b60;
+  --bg-color: #fdfdfdf;
+  --text-color: #222;
+  --highlight-color: #ffeb3b;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  padding: 20px;
+  font-size: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.imagem-banner {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: block;
+}
+
+.controles {
+  background: #eee;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-right: 8px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.destaque {
+  background-color: var(--highlight-color);
+  font-weight: bold;
+  padding: 2px 4px;
+  border: 1px solid #cca300;
+  border-radius: 3px;
+}
+
+#resultado-contagem {
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+#texto {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  line-height: 1.9;
+}
